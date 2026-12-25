@@ -33,9 +33,10 @@ export default {
 .game-panel {
   width: 450px;
   height: 670px;
-  border: 4px solid #bdbdbd;
-  border-radius: 2px;
-  background-color: #faf8ef;
+  border: 4px solid #ddd4ee;
+  border-radius: 20px;
+  background-color: #fff;
+  box-shadow: 0 20px 55px rgba(65, 46, 112, 0.16);
   padding: 10px;
   display: flex;
   flex-direction: column;

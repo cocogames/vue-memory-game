@@ -12,10 +12,12 @@ export default {}
   height: 100px;
   line-height: 90px;
   padding: 5px;
-  border-radius: 5px;
-  background-color: #5979ac;
+  border-radius: 14px;
+  background-color: #6750c9;
+  box-shadow: 0 6px 0 #493695;
   color: #fff;
   text-align: center;
+  letter-spacing: -0.02em;
 }
 a {
   text-decoration: none;

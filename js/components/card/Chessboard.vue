@@ -51,9 +51,10 @@ export default {
 .chessboard {
   margin-top: 20px;
   width: 100%;
-  background-color: #fff;
+  background-color: #f7f5fb;
+  border: 1px solid #eee8f6;
   height: 530px;
-  border-radius: 4px;
+  border-radius: 14px;
   padding: 10px 5px;
   display: flex;
   flex-wrap: wrap;

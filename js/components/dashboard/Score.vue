@@ -20,13 +20,14 @@ export default {
   width: 120px;
   height: 100px;
   padding: 10px;
-  background-color: #bbada0;
-  border-radius: 5px;
+  background-color: #29243f;
+  border: 1px solid #29243f;
+  border-radius: 14px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   align-items: center;
-  color: #eae0d1;
+  color: #d9cfed;
 }
 
 span {

@@ -35,15 +35,22 @@ export default {
   height: 20px;
   line-height: 20px;
   text-align: center;
+  color: #6750c9;
   font-size: 18px;
   font-weight: bold;
 }
 a {
+  color: #6750c9;
   text-decoration: none;
+  text-underline-offset: 3px;
+}
+a:hover {
+  text-decoration: underline;
 }
 .elapsed {
   position: absolute;
   right: 10px;
+  color: #766c89;
   font-size: 15px;
   font-weight: normal;
 }

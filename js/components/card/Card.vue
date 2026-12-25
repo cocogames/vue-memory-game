@@ -1,5 +1,14 @@
 <template>
-  <div class="container" @click="flip">
+  <div
+    class="container"
+    role="button"
+    tabindex="0"
+    :aria-label="option.flipped ? option.cardName : 'Hidden card'"
+    :aria-pressed="option.flipped ? 'true' : 'false'"
+    @click="flip"
+    @keydown.enter.prevent="flip"
+    @keydown.space.prevent="flip"
+  >
     <div class="card" :class="{ flipped: option.flipped }">
       <img v-if="option.cardName === '8-ball'" class="front" src="../../../img/8-ball.png" />
       <img v-if="option.cardName === 'baked-potato'" class="front" src="../../../img/baked-potato.png" />
@@ -58,6 +67,8 @@ export default {
 .card {
   width: 100%;
   height: 100%;
+  border-radius: 10px;
+  background: #6750c9;
   transition: transform 1s;
   transform-style: preserve-3d;
 }
@@ -71,16 +82,19 @@ export default {
   height: 100%;
   width: 100%;
   position: absolute;
+  border-radius: 9px;
+  box-shadow: 0 4px 10px rgba(65, 46, 112, 0.14);
   backface-visibility: hidden;
 }
 
 .card .back {
-  background: blue;
+  background: #6750c9;
+  mix-blend-mode: multiply;
   transform: rotateY(0deg);
 }
 
 .card .front {
-  background: blue;
+  background: #fff;
   transform: rotateY(180deg);
 }
 

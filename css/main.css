@@ -13,4 +13,32 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
+    color: #29243f;
+    background-color: #f7f5fb;
+    background-image: radial-gradient(circle at 1px 1px, rgba(103, 80, 201, .1) 1px, transparent 0);
+    background-size: 24px 24px;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+a,
+button,
+[role="button"] {
+    -webkit-tap-highlight-color: transparent;
+}
+
+a:focus-visible,
+button:focus-visible,
+[role="button"]:focus-visible {
+    outline: 3px solid #6750c9;
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+    }
 }
